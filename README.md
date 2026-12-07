@@ -13,3 +13,4 @@ Công ty Cổ phần Nhân lực và Thương mại SIMCO Sông Đà (SIMCO Sôn
 - Pinterest: https://pinterest.com/hotrosimcosongda
 - Threads: https://threads.com/@simcosongda
 - 500px: https://500px.com/p/simcosongda
+- LinkedIn: https://www.linkedin.com/in/%C4%91%E1%BB%A9c-nguy%E1%BB%85n-b1a244445/
