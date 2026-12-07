@@ -6,7 +6,7 @@ Công ty Cổ phần Nhân lực và Thương mại SIMCO Sông Đà (SIMCO Sôn
 
 - YouTube: https://youtube.com/@xkldsimcosongda
 - TikTok: https://tiktok.com/@simcosongda6
-- Facebook: https://facebook.com/simcosongda
+- Facebook: https://facebook.com/profile.php?id=100076198140319
 - Zalo: https://zalo.me/0979940659
 - Instagram: https://instagram.com/simcosongda
 - X: https://x.com/SONGDASIMCO
